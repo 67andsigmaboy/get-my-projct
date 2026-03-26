@@ -1,0 +1,30 @@
+body  {
+    background:linear-garadient(to right, #ff7e5f, #feb47b);
+    font-family: 'Arial', sans-serif;
+}
+.about {
+    display: block;
+    margin: 50px auto;
+    width: 80%;
+    background-color: rgba(255, 0, 0, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+}
+.m-heading{
+    font-size: 2.5rem;
+    color: #333;
+    font-weight: 700;
+    margin:20px 0;
+}
+.btn-outline-warning {
+    border-width:2px;
+    font-weight:600;
+    padding:10px 20px;
+    transition:all 0.3s ease;
+}
+.btn-outline-warning:hover {
+    background-color: #ff7e5f;
+    color: #fff;
+    border-color: #ff7e5f;
+}
+
